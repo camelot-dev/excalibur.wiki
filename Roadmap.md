@@ -1,4 +1,4 @@
-This page of the wiki details the development roadmap for Excalibur. You can check out the HISTORY.md on the repo to see release history.
+This page of the wiki details the development roadmap for Excalibur. You can check out the HISTORY.md on the repo to see release history. Note: Expect each milestone to be more detailed and linked with issues soon!
 
 ## v0.2.0
 - Table extraction rules as saved presets which can then be applied on different PDFs to extract tables with similar structures.
