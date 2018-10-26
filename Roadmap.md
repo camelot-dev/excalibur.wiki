@@ -11,6 +11,8 @@ This page of the wiki details the development roadmap for Excalibur. You can che
 
 - Job scheduling and incoming/outgoing webhooks.
 
+<hr>
+
 ## November
 
 ### Week 1
