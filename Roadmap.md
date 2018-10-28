@@ -3,7 +3,7 @@ This page of the wiki details the development roadmap for Excalibur. You can che
 We're participating in [Pioneer](https://pioneer.app/)! Here is a list of features we plan to ship:
 
 - **Workspace**
-    - More library options
+    - More Camelot options
     - Table auto-detection
     - Save new rule
     - Select existing rule
