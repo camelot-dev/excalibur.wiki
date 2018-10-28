@@ -6,14 +6,14 @@ We're participating in [Pioneer](https://pioneer.app/)! Here is a list features 
     - Table auto-detection
     - Save new rule
     - Select existing rule
+    - Start job with a rule and one/multiple PDFs
 - Rules
     - Rules manager
         - View rule parameters
         - Modify existing rules
         - Upload and download rules as JSON to move them between Excalibur installations
 - Jobs
-    - Start jobs with a rule and multiple PDFs
-    - View existing jobs
+    - View existing jobs and download data
 
 ### Week 1
 
