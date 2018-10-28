@@ -1,6 +1,6 @@
 This page of the wiki details the development roadmap for Excalibur. You can check out the HISTORY.md on the repo to see release history.
 
-We're participating in [Pioneer](https://pioneer.app/)! Here is a list features we plan to ship:
+We're participating in [Pioneer](https://pioneer.app/)! Here is a list of features we plan to ship:
 
 - **Workspace**
     - More library options
