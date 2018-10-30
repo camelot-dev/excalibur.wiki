@@ -28,7 +28,8 @@ We're participating in [Pioneer](https://pioneer.app/)! Here is a list of featur
     - Add stream auto-detection (Camelot [#102](https://github.com/socialcopsdev/camelot/issues/102))
     - Add option to return table boundaries (Camelot [#186](https://github.com/socialcopsdev/camelot/issues/186))
     - Add auto-detection to workspace
-        - **Q: How to guess between lattice/stream? A: Compute both and load different detections based on selected flavor.**
+        - **Q: How to guess between lattice/stream?**<br>
+          **A: Compute both and load different detections based on selected flavor.**
 - Set up AWS instance
 - Add support for having multiple users on single instance
 - Add sign-in to the cloud instance on tryexcalibur.com
