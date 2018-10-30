@@ -20,10 +20,11 @@ We're participating in [Pioneer](https://pioneer.app/)! Here is a list of featur
 
 ### Week 1
 
-- Set up static website using gh-pages (tryexcalibur.com)
+- Set up static website (tryexcalibur.com) using gh-pages
 - Add MySQL and Celery support
 - Add option to return table boundaries to Camelot, then add table auto-detection to workspace
 - Set up AWS instance
+- Add sign-in to the cloud-instance on tryexcalibur.com
 - Progress update due November 5, 12pm IST
 
 ### Week 2
