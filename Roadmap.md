@@ -2,19 +2,21 @@ This page of the wiki details the development roadmap for Excalibur. You can che
 
 We're participating in [Pioneer](https://pioneer.app/)! Here is a list of features we plan to ship:
 
-- **Workspace**
-    - More Camelot options
-    - Table auto-detection
-    - Save new rule
-    - Select existing rule
-    - Start job with a rule and one/multiple uploaded PDFs
-- **Rules**
-    - View rule parameters
-    - Modify existing rules
-    - Upload and download rules as JSON to move them between Excalibur installations
-- **Jobs**
-    - Start job with a rule and one/multiple uploaded PDFs
-    - View existing jobs and download data
+- MySQL and Celery support
+- Web interface enhancements
+    - **Workspace**
+        - More Camelot options
+        - Table auto-detection
+        - Save new rule
+        - **Select existing rule** (Load table areas/columns on image)
+        - Start job with a rule and one/multiple uploaded PDFs
+    - **Rules**
+        - View rule parameters
+        - Modify existing rules
+        - Upload and download rules as JSON to move them between Excalibur installations
+    - **Jobs**
+        - **Start job with a rule and one/multiple uploaded PDFs** (A list/directory-like view where user can multi-select uploaded PDFs)
+        - View existing jobs and download data
 
 ### Week 1
 
