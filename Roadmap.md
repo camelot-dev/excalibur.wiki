@@ -20,24 +20,31 @@ We're participating in [Pioneer](https://pioneer.app/)! Here is a list of featur
 
 ### Week 1
 
+**Progress updates due November 5, 12pm IST**
+
 - Set up static website (tryexcalibur.com) using gh-pages
 - Add MySQL and Celery support
 - Add option to return table boundaries to Camelot, then add table auto-detection to workspace
 - Set up AWS instance
 - Add sign-in to the cloud-instance on tryexcalibur.com
-- Progress update due November 5, 12pm IST
 
 ### Week 2
 
-- Progress update due November 12, 12pm IST
+**Progress updates due November 12, 12pm IST**
+
+-
 
 ### Week 3
 
-- Progress update due November 19, 12pm IST
+**Progress updates due November 19, 12pm IST**
+
+-
 
 ### Week 4
 
-- Progress update due November 26, 12pm IST
+**Progress updates due November 26, 12pm IST**
+
+-
 
 <hr>
 
