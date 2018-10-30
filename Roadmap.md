@@ -20,30 +20,33 @@ We're participating in [Pioneer](https://pioneer.app/)! Here is a list of featur
 
 ### Week 1
 
-**Progress updates due November 5, 12pm IST**
+**Progress update due November 5, 12pm IST**
 
 - ~Set up static website (tryexcalibur.com) using gh-pages~ Redirect tryexcalibur.com to readthedocs ✔️ 
 - Add MySQL and Celery support
-- Add option to return table boundaries to Camelot, then add table auto-detection to workspace
+- Table auto-detection
+    - Add stream auto-detection (Camelot)
+    - Add option to return table boundaries (Camelot)
+    - Add table (how to guess between lattice/stream?) auto-detection to workspace
 - Set up AWS instance
 - Add support for having multiple users on single instance
 - Add sign-in to the cloud instance on tryexcalibur.com
 
 ### Week 2
 
-**Progress updates due November 12, 12pm IST**
+**Progress update due November 12, 12pm IST**
 
 -
 
 ### Week 3
 
-**Progress updates due November 19, 12pm IST**
+**Progress update due November 19, 12pm IST**
 
 -
 
 ### Week 4
 
-**Progress updates due November 26, 12pm IST**
+**Progress update due November 26, 12pm IST**
 
 -
 
