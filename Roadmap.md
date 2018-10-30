@@ -26,7 +26,8 @@ We're participating in [Pioneer](https://pioneer.app/)! Here is a list of featur
 - Add MySQL and Celery support
 - Add option to return table boundaries to Camelot, then add table auto-detection to workspace
 - Set up AWS instance
-- Add sign-in to the cloud-instance on tryexcalibur.com
+- Add support for having multiple users on single instance
+- Add sign-in to the cloud instance on tryexcalibur.com
 
 ### Week 2
 
