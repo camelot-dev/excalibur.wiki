@@ -25,8 +25,8 @@ We're participating in [Pioneer](https://pioneer.app/)! Here is a list of featur
 - ~Set up static website (tryexcalibur.com) using gh-pages~ Redirect tryexcalibur.com to readthedocs ✔️ 
 - Add MySQL and Celery support
 - Table auto-detection
-    - Add stream auto-detection (Camelot)
-    - Add option to return table boundaries (Camelot)
+    - Add stream auto-detection (Camelot [#102](https://github.com/socialcopsdev/camelot/issues/102))
+    - Add option to return table boundaries (Camelot [#186](https://github.com/socialcopsdev/camelot/issues/186))
     - Add table (how to guess between lattice/stream?) auto-detection to workspace
 - Set up AWS instance
 - Add support for having multiple users on single instance
