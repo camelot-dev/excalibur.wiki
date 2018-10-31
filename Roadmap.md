@@ -30,7 +30,7 @@ We're participating in [Pioneer](https://pioneer.app/)! Here is a list of featur
     - Add auto-detection to workspace
         - **Q: How to guess between lattice/stream?**<br>**A: Compute both and load different detections based on selected flavor.**
 - Set up AWS instance
-- Add support for having multiple users on single instance
+- Add Flask-Login and gunicorn
 - Add sign-in to the cloud instance on tryexcalibur.com
 
 ### Week 2
