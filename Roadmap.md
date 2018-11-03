@@ -23,11 +23,11 @@ We're participating in [Pioneer](https://pioneer.app/)! Here is a list of featur
 **Progress update due November 5, 12pm IST**
 
 - Add MySQL and Celery support
-- Table auto-detection
-    - Add stream auto-detection (Camelot [#102](https://github.com/socialcopsdev/camelot/issues/102))
-    - Add option to return table boundaries (Camelot [#186](https://github.com/socialcopsdev/camelot/issues/186))
-    - Add auto-detection to workspace
+- ~Table auto-detection~
+    - ~Add option to return table boundaries (Camelot [#186](https://github.com/socialcopsdev/camelot/issues/186))~
+    - ~Add auto-detection to workspace~
         - **Q: How to guess between lattice/stream?**<br>**A: Compute both and load different detections based on selected flavor.**
+    - Bonus: Add stream auto-detection (Camelot [#102](https://github.com/socialcopsdev/camelot/issues/102))
 - Add static website (tryexcalibur.com)
 
 ### Week 2
