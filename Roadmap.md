@@ -62,7 +62,7 @@ We're participating in [Pioneer](https://pioneer.app/)! Here is a list of featur
 
 ## v0.4.0
 
-- Extract tables from multiple PDFs in one go using an extraction rule, by starting jobs.
+- Extract tables from multiple PDFs in one go using an extraction rule by starting jobs.
 
 ## v0.5.0
 
