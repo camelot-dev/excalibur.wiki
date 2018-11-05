@@ -52,11 +52,18 @@ We're participating in [Pioneer](https://pioneer.app/)! Here is a list of featur
 
 **Note: Expect each milestone to be more detailed and linked with issues soon!**
 
-## v0.2.0
-- Table extraction rules as saved presets which can then be applied on different PDFs to extract tables with similar structures.
-- Extract tables from multiple PDFs in one go using an extraction rule, by starting jobs.
-- Make it configurable with MySQL and Celery for parallel and distributed workloads. (By default, sqlite and multiprocessing are used for sequential workloads.)
+## v0.2.0 ✔️ 
+
+- Configurable with MySQL and Celery for parallel and distributed workloads. (By default, sqlite and multiprocessing are used for sequential workloads.)
 
 ## v0.3.0
 
-- Job scheduling and incoming/outgoing webhooks.
+- Table extraction rules as saved presets which can then be applied on different PDFs to extract tables with similar structures.
+
+## v0.4.0
+
+- Extract tables from multiple PDFs in one go using an extraction rule, by starting jobs.
+
+## v0.5.0
+
+- Incoming/outgoing webhooks.
