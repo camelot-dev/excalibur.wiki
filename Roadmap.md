@@ -31,7 +31,7 @@ We're participating in [Pioneer](https://pioneer.app/)! Here is a list of featur
 **Progress update due November 19, 12pm IST**
 
 - **Rules**
-    - Upload and download rules as JSON to move them between Excalibur installations
+    - **Start job with a rule and one/multiple uploaded PDFs** (A list/directory-like view where user can multi-select uploaded PDFs)
 
 - **Jobs**
     - **Start job with a rule and one/multiple uploaded PDFs** (A list/directory-like view where user can multi-select uploaded PDFs)
