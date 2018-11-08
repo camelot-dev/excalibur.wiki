@@ -2,11 +2,11 @@ This page of the wiki details the development roadmap for Excalibur. You can che
 
 We're participating in [Pioneer](https://pioneer.app/)! Here is a list of features we plan to ship:
 
-- MySQL and Celery support
+- ~MySQL and Celery support~
 - Web interface enhancements
     - **Workspace**
-        - More Camelot options
-        - Table auto-detection (Load table areas on image)
+        - ~More Camelot options~
+        - ~Table auto-detection (Load table areas on image)~
         - Save new rule
         - **Select existing rule** (Load table areas/columns on image)
         - Start job with a rule and one/multiple uploaded PDFs
