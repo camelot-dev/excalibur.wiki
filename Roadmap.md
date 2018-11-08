@@ -1,22 +1,6 @@
 This page of the wiki details the development roadmap for Excalibur. You can check out the [HISTORY.md](https://github.com/camelot-dev/excalibur/blob/master/HISTORY.md) to see release history.
 
-We're participating in [Pioneer](https://pioneer.app/)! Here is a list of features we plan to ship:
-
-- ~MySQL and Celery support~
-- Web interface enhancements
-    - **Workspace**
-        - ~More Camelot options~
-        - ~Table auto-detection (Load table areas on image)~
-        - Save rule as preset
-        - **Select existing rule** (Load table areas/columns on image)
-        - Start job with a rule and one/multiple uploaded PDFs
-    - **Rules**
-        - View rule parameters
-        - Modify existing rules
-        - Upload and download rules as JSON to move them between Excalibur installations
-    - **Jobs**
-        - **Start job with a rule and one/multiple uploaded PDFs** (A list/directory-like view where user can multi-select uploaded PDFs)
-        - View existing jobs and download data
+We're participating in [Pioneer](https://pioneer.app/)! Here is a list of features we plan to ship every week:
 
 ### Week 1
 
@@ -34,10 +18,10 @@ We're participating in [Pioneer](https://pioneer.app/)! Here is a list of featur
 **Progress update due November 12, 12pm IST**
 
 - Add stream auto-detection (Camelot [#102](https://github.com/socialcopsdev/camelot/issues/102))
-- Workspace
+- **Workspace**
     - Save rule as preset
-    - Select existing rule (Load table areas/columns on image)
-- Rules
+    - **Select existing rule** (Load table areas/columns on image)
+- **Rules**
     - View rule parameters
     - Modify existing rules
     - Upload and download rules as JSON to move them between Excalibur installations
@@ -46,7 +30,12 @@ We're participating in [Pioneer](https://pioneer.app/)! Here is a list of featur
 
 **Progress update due November 19, 12pm IST**
 
--
+- **Rules**
+    - Upload and download rules as JSON to move them between Excalibur installations
+
+- **Jobs**
+    - **Start job with a rule and one/multiple uploaded PDFs** (A list/directory-like view where user can multi-select uploaded PDFs)
+    - View existing jobs and download data
 
 ### Week 4
 
