@@ -7,7 +7,7 @@ We're participating in [Pioneer](https://pioneer.app/)! Here is a list of featur
     - **Workspace**
         - ~More Camelot options~
         - ~Table auto-detection (Load table areas on image)~
-        - Save new rule
+        - Save rule as preset
         - **Select existing rule** (Load table areas/columns on image)
         - Start job with a rule and one/multiple uploaded PDFs
     - **Rules**
@@ -28,13 +28,19 @@ We're participating in [Pioneer](https://pioneer.app/)! Here is a list of featur
     - ~Add option to return table boundaries (Camelot [#186](https://github.com/socialcopsdev/camelot/issues/186))~
     - ~Add auto-detection to workspace~
         - **Q: How to guess between lattice/stream?**<br>**A: Compute both and load different detections based on selected flavor.**
-    - Bonus: Add stream auto-detection (Camelot [#102](https://github.com/socialcopsdev/camelot/issues/102))
 
 ### Week 2
 
 **Progress update due November 12, 12pm IST**
 
--
+- Add stream auto-detection (Camelot [#102](https://github.com/socialcopsdev/camelot/issues/102))
+- Workspace
+    - Save rule as preset
+    - Select existing rule (Load table areas/columns on image)
+- Rules
+    - View rule parameters
+    - Modify existing rules
+    - Upload and download rules as JSON to move them between Excalibur installations
 
 ### Week 3
 
