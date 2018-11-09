@@ -23,7 +23,6 @@ We're participating in [Pioneer](https://pioneer.app/)'s November 2018 edition! 
     - **Select existing rule** (Load table areas/columns on image)
 - **Rules**
     - View rule parameters
-    - Modify existing rules
     - Upload and download rules as JSON to move them between Excalibur installations
 
 ### Week 3
