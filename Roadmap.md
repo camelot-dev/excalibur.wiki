@@ -22,7 +22,7 @@ We're participating in [Pioneer](https://pioneer.app/)'s November 2018 edition! 
     - Save rule as preset
     - **Select existing rule** (Load table areas/columns on image)
 - **Rules**
-    - View rule parameters
+    - View/Edit rule parameters
     - Upload and download rules as JSON to move them between Excalibur installations
 
 ### Week 3
