@@ -6,21 +6,22 @@ We're participating in [Pioneer](https://pioneer.app/)'s November 2018 edition! 
 
 **Progress update due November 5, 12pm IST**
 
-- ~Add static website (tryexcalibur.com)~
-- ~Add MySQL and Celery support~
-- ~Table auto-detection~
+- ~Add static website (tryexcalibur.com)~ [#6](https://github.com/camelot-dev/excalibur/pull/6)
+- ~Table auto-detection~ [#7](https://github.com/camelot-dev/excalibur/pull/7)
     - ~Add option to return table boundaries (Camelot [#186](https://github.com/socialcopsdev/camelot/issues/186))~
     - ~Add auto-detection to workspace~
         - **Q: How to guess between lattice/stream?**<br>**A: Compute both and load different detections based on selected flavor.**
+- ~Add MySQL and Celery support~ [#8](https://github.com/camelot-dev/excalibur/pull/8)
 
 ### Week 2
 
 **Progress update due November 12, 12pm IST**
 
-- ~**Workspace**~
+- Update website content and ui [#15](https://github.com/camelot-dev/excalibur/pull/15)
+- ~**Workspace**~ [#17](https://github.com/camelot-dev/excalibur/pull/17)
     - ~Save rule as preset~
     - ~**Select existing rule** (Load table areas/columns on image)~
-- ~**Rules**~
+- ~**Rules**~ [#17](https://github.com/camelot-dev/excalibur/pull/17)
     - ~View rule parameters~
     - ~Upload and download rules as JSON to move them between Excalibur installations~
 
