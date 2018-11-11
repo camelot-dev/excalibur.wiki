@@ -17,7 +17,7 @@ We're participating in [Pioneer](https://pioneer.app/)'s November 2018 edition! 
 
 **Progress update due November 12, 12pm IST**
 
-- Update website content and ui [#15](https://github.com/camelot-dev/excalibur/pull/15)
+- ~Update website content and ui~ [#15](https://github.com/camelot-dev/excalibur/pull/15)
 - ~**Workspace**~ [#17](https://github.com/camelot-dev/excalibur/pull/17)
     - ~Save rule as preset~
     - ~**Select existing rule** (Load table areas/columns on image)~
