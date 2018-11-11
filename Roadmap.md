@@ -18,12 +18,12 @@ We're participating in [Pioneer](https://pioneer.app/)'s November 2018 edition! 
 **Progress update due November 12, 12pm IST**
 
 - Add stream auto-detection (Camelot [#102](https://github.com/socialcopsdev/camelot/issues/102))
-- **Workspace**
-    - Save rule as preset
-    - **Select existing rule** (Load table areas/columns on image)
-- **Rules**
-    - View rule parameters
-    - Upload and download rules as JSON to move them between Excalibur installations
+- ~**Workspace**~
+    - ~Save rule as preset~
+    - ~**Select existing rule** (Load table areas/columns on image)~
+- ~**Rules**~
+    - ~View rule parameters~
+    - ~Upload and download rules as JSON to move them between Excalibur installations~
 
 ### Week 3
 
