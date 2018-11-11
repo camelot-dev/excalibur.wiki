@@ -42,8 +42,6 @@ We're participating in [Pioneer](https://pioneer.app/)'s November 2018 edition! 
 
 <hr>
 
-**Note: Expect each milestone to be more detailed and linked with issues soon!**
-
 ## v0.2.0 ✔️ 
 
 - Configurable with MySQL and Celery for parallel and distributed workloads. (By default, sqlite and multiprocessing are used for sequential workloads.)
