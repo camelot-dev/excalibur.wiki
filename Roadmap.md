@@ -57,4 +57,4 @@ We're participating in [Pioneer](https://pioneer.app/)'s November 2018 edition! 
 
 ## v0.5.0
 
-- Incoming/outgoing webhooks.
+- A public web API (Incoming/outgoing webhooks)
