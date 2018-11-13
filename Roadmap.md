@@ -33,13 +33,13 @@ We're participating in [Pioneer](https://pioneer.app/)'s November 2018 edition! 
 - **Rules** + **Jobs**
     - **Start job with a rule and one/multiple uploaded PDFs** (A list/directory-like view where user can multi-select uploaded PDFs)
 
-### Week 4
-
-**Progress update due November 26, 12pm IST**
-
 - **Jobs**
     - View existing jobs and download data
     - Job progress bar
+
+### Week 4
+
+**Progress update due November 26, 12pm IST**
 
 <hr>
 
