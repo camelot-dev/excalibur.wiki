@@ -30,7 +30,7 @@ We're participating in [Pioneer](https://pioneer.app/)'s November 2018 edition! 
 **Progress update due November 19, 12pm IST**
 
 - Add stream auto-detection (Camelot [#102](https://github.com/socialcopsdev/camelot/issues/102))
-- **Rules**
+- **Rules** + **Jobs**
     - **Start job with a rule and one/multiple uploaded PDFs** (A list/directory-like view where user can multi-select uploaded PDFs)
 
 ### Week 4
