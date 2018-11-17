@@ -47,7 +47,7 @@ We're participating in [Pioneer](https://pioneer.app/)'s November 2018 edition! 
 
 - Configurable with MySQL and Celery for parallel and distributed workloads. (By default, sqlite and multiprocessing are used for sequential workloads.)
 
-## v0.3.0
+## v0.3.0 ✔️
 
 - Table extraction rules as saved presets which can then be applied on different PDFs to extract tables with similar structures.
 
