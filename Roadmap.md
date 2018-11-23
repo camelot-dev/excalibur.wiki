@@ -51,7 +51,7 @@ We're participating in [Pioneer](https://pioneer.app/)'s November 2018 edition! 
 
 - Table extraction rules as saved presets which can then be applied on different PDFs to extract tables with similar structures.
 
-## v0.4.0
+## v0.4.0 ✔️
 
 - Merge [#20](https://github.com/camelot-dev/excalibur/pull/20)
 
